@@ -1,0 +1,253 @@
+:root {
+    --primary-color: #4361ee;
+    --primary-light: #4895ef;
+    --secondary-color: #3f37c9;
+    --success-color: #4cc9f0;
+    --danger-color: #f72585;
+    --warning-color: #f8961e;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --gray-color: #6c757d;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+    
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+    
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.6;
+}
+    
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 25px;
+    overflow: hidden;
+}
+    
+h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+    
+h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+    
+input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: var(--transition);
+    margin-bottom: 15px;
+}
+    
+input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(67, 97, 238, 0.2);
+}
+    
+button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: var(--transition);
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+    
+button:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+    
+button:active {
+    transform: translateY(0);
+}
+    
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+    
+a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+    
+.back {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 900;
+}
+
+a.back:hover {
+    text-decoration: none;
+    color: rgb(149, 37, 37);
+}
+    
+p {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    color: var(--gray-color);
+}
+    
+.chat-box {
+    height: 350px;
+    overflow-y: auto;
+    border: 1px solid #e9ecef;
+    border-radius: var(--border-radius);
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+}
+    
+.message {
+    margin: 10px 0;
+    padding: 10px 15px;
+    border-radius: 18px;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+    
+.message strong {
+    color: var(--primary-color);
+}
+    
+.user-list {
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    padding: 15px;
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+    
+.user-list strong {
+    color: var(--dark-color);
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+    
+.user-list ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+    
+.user-list li {
+    background: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+    
+.active {
+    color: var(--success-color);
+    font-weight: bold;
+    border: 1px solid var(--success-color);
+}
+    
+.pilih {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+    
+.logout button, .ubah button {
+    background: var(--danger-color);
+}
+    
+.ubah button {
+    background: var(--warning-color);
+}
+    
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        margin: 10px;
+    }
+      
+    h2 {
+        font-size: 1.5rem;
+    }
+      
+    .chat-box {
+        height: 300px;
+    }
+      
+    .message {
+        max-width: 90%;
+    }
+      
+    .pilih {
+        flex-direction: column;
+        gap: 10px;
+    }
+      
+    .pilih button {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+    
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+      
+    .container {
+        padding: 12px;
+    }
+      
+    h2 {
+        font-size: 1.3rem;
+    }
+      
+    .chat-box {
+        height: 250px;
+    }
+      
+    input, button {
+        font-size: 14px;
+    }
+      
+    .user-list ul {
+        flex-direction: column;
+    }
+}
